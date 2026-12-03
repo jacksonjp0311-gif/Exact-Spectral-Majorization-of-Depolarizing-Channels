@@ -1,0 +1,32 @@
+{
+  "protocol": "preregistered exhaustive integer enumeration",
+  "cases": 930,
+  "inequalities": 35094,
+  "violations": 0,
+  "equalities": 13006,
+  "minimum_integer_margin": 0,
+  "dimensions": {
+    "2x4": {
+      "graphs": 64,
+      "cases": 384,
+      "inequalities": 6144,
+      "violations": 0
+    },
+    "3x3": {
+      "graphs": 27,
+      "cases": 162,
+      "inequalities": 4374,
+      "violations": 0
+    },
+    "4x3": {
+      "graphs": 64,
+      "cases": 384,
+      "inequalities": 24576,
+      "violations": 0
+    }
+  },
+  "expected_cases": 930,
+  "expected_inequalities": 35094,
+  "case_count_matches_preregistration": true,
+  "inequality_count_matches_preregistration": true
+}

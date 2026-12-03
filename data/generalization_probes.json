@@ -1,0 +1,80 @@
+{
+  "interpretation": "finite falsification probes only; they neither prove nor extend the graph-state theorem",
+  "seed": 8675309,
+  "tolerance": 1e-10,
+  "probes": [
+    {
+      "family": "random_flat_phase",
+      "d": 2,
+      "n": 3,
+      "p": 0.25,
+      "trials": 12,
+      "minimum_margin": -1.1275702593849246e-16,
+      "violations": 0
+    },
+    {
+      "family": "random_flat_phase",
+      "d": 2,
+      "n": 3,
+      "p": 0.6,
+      "trials": 12,
+      "minimum_margin": -4.2674197509029455e-16,
+      "violations": 0
+    },
+    {
+      "family": "random_flat_phase",
+      "d": 2,
+      "n": 3,
+      "p": 1.0,
+      "trials": 12,
+      "minimum_margin": 0.0,
+      "violations": 0
+    },
+    {
+      "family": "random_flat_phase",
+      "d": 2,
+      "n": 3,
+      "p": 1.3333333333333333,
+      "trials": 12,
+      "minimum_margin": 0.0,
+      "violations": 0
+    },
+    {
+      "family": "haar_pure",
+      "d": 2,
+      "n": 3,
+      "p": 0.25,
+      "trials": 12,
+      "minimum_margin": -4.371503159461554e-16,
+      "violations": 0
+    },
+    {
+      "family": "haar_pure",
+      "d": 2,
+      "n": 3,
+      "p": 0.6,
+      "trials": 12,
+      "minimum_margin": -4.163336342344337e-16,
+      "violations": 0
+    },
+    {
+      "family": "haar_pure",
+      "d": 2,
+      "n": 3,
+      "p": 1.0,
+      "trials": 12,
+      "minimum_margin": -2.220446049250313e-16,
+      "violations": 0
+    },
+    {
+      "family": "haar_pure",
+      "d": 2,
+      "n": 3,
+      "p": 1.3333333333333333,
+      "trials": 12,
+      "minimum_margin": -2.7755575615628914e-16,
+      "violations": 0
+    }
+  ],
+  "counterexamples_found": 0
+}

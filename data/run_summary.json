@@ -1,0 +1,7 @@
+{
+  "exact_enumeration_pass": true,
+  "direct_matrix_pass": true,
+  "two_site_operator_pass": true,
+  "generalization_probe_counterexamples": 0,
+  "interpretation": "numerical corroboration is separate from the analytic proof; no generalized theorem is inferred from random probes"
+}
